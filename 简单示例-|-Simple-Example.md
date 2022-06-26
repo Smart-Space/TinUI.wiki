@@ -16,13 +16,13 @@ ui=TinUI(r)
 ui.pack(fill='both',expand=True)#填充窗口
 
 #绘制若干个按钮
-u.add_button((5,5),text='one')
-u.add_button((55,5),text='two1')
-u.add_button((55,40),text='two2')
-u.add_button((110,5),text='three')
+ui.add_button((5,5),text='one')
+ui.add_button((55,5),text='two1')
+ui.add_button((55,40),text='two2')
+ui.add_button((110,5),text='three')
 
 #绘制一个输入框，并绑定到处理函数：dop
-u.add_entry((5,180),350,'这里用来输入',command=dop)
+ui.add_entry((5,180),350,'这里用来输入',command=dop)
 
 r.mainloop()
 ```
